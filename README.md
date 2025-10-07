@@ -1,5 +1,6 @@
-# CS351 Programming Assignment 4 - LetExp Language
-## Due: October 8, 2025
+# CS351 Programming Assignment 4 - Environments
+
+## Due: October 22, 2025
 
 Relevant slides: Slides 3 up to and including those for V5.
 
@@ -32,7 +33,6 @@ in
 
 [Write your answer here]
 
-
 ## QUESTION 2 - Nested Let Conversion
 
 Repeat the above with the following expression:
@@ -52,7 +52,6 @@ in
 ### ANSWER 2
 
 [Write your answer here]
-
 
 ## QUESTION 3 - NEG Primitive (q3/)
 
@@ -86,7 +85,6 @@ neg(-11)
 add1(10)
 ```
 
-
 ## QUESTION 4 - MACRO Implementation (q4/)
 
 `./q4/` contains a copy of V5. You will modify code in `./q4/` to
@@ -114,8 +112,8 @@ evaluate to 3 when the body is evaluated, since the body is evaluated in the
 environment captured where the procedure is defined, which has x bound to 3.
 
 Another approach to dealing with variables that occur free in a procedure body
-is to use their bindings where the procedure is *applied* rather than where the
-procedure is *defined*. This approach is called dynamic scope rules, to
+is to use their bindings where the procedure is _applied_ rather than where the
+procedure is _defined_. This approach is called dynamic scope rules, to
 distinguish it from static scope rules.
 
 We want to maintain the static scoping behavior of procedures, so to implement
