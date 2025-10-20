@@ -31,8 +31,7 @@ in
 
 ### ANSWER 1
 
-[Write your answer here]
-
+.(proc(x,y,z) +(x,+(y,z)))(3,5,8)
 ## QUESTION 2 - Nested Let Conversion
 
 Repeat the above with the following expression:
@@ -51,7 +50,7 @@ in
 
 ### ANSWER 2
 
-[Write your answer here]
+(.prov(x) .prov(y) +(x,+(y,2))(5))(3)
 
 ## QUESTION 3 - NEG Primitive (q3/)
 
