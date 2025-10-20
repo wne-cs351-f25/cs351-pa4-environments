@@ -144,6 +144,20 @@ Proc
     }
 %%%
 
+MacroExp
+%%%
+    public Val eval (Env env){
+        return macro.makeMacro();
+    }
+%%%
+
+Macro
+%%%
+    public Val makeMacro(){
+        return new MacroVal(formals, exp);
+    }
+%%%
+
 LetDecls:init
 %%%
         // check for duplicates during parsing
